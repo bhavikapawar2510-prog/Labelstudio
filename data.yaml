@@ -1,0 +1,8 @@
+path: C:/Users/Admin/Desktop/ananth
+
+train: train/images
+val: test/images
+
+names:
+  0: person
+  1: with_helmet
